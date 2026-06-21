@@ -1,25 +1,27 @@
-# Título do Projeto
+# Agenda de Compromissos
 
-`CURSO`
+`Analise e Desenvolvimento de Sistemas`
 
-`DISCIPLINA`
+`Desenvolvimento Web - Front End`
 
-`SEMESTRE`
+`1S - Primeiro Semestres`
 
-[Descrever resumidamente, em um ou dois parágrafos, o projeto desenvolvido.]
+Este projeto propõe a criação de um site para o gerenciamento de compromissos diários. O objetivo principal é auxiliar usuários na organização de tarefas e prazos, combatendo a desorganização e o esquecimento em rotinas intensas.
+- Público-alvo: Estudantes, profissionais, pais e idosos que buscam melhor gestão do tempo.Funcionalidades 
+- Principais: Cadastro de contas, criação, edição e exclusão de tarefas com data/hora, definição de lembretes e organização por prioridade.
+- Diferenciais Técnicos: Interface web intuitiva, responsiva para dispositivos móveis e com foco em segurança de dados.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+* Pablo Luiz Amaro de Miranda
+* William Rocha Dos Santos
+* Lucas Felipe dos Santos Lamarca
+* José Júlio de Paiva Neto
+* Marco Tulio Willig Dias Coelho 
 
 ## Orientador
 
-* Nome completo do professor
+* Clóvis Lemos Tavares
 
 # Documentação
 
@@ -35,7 +37,7 @@
 
 # Hospedagem
 
-* Insira o endereço eletrônico público de acesso ao conteúdo publicado. 
+* A aplicação em HTML/CSS/JS é um projeto que pode ser utilizado tanto em servidores como em navegadores web. Clique <a href="https://icei-puc-minas-pmv-ads.github.io/pmv-ads-2026-1-e1-proj-web-t8-agenda-de-compromissos/">aqui</a> para acessá-lo. 
 
 # Código-Fonte
 
