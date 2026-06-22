@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios - Refinance</title>
+
+    <link rel="stylesheet" href="../../menu/styleMenu.css">
+    <link rel="stylesheet" href="style-relatorios.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="../../paginaCadastro/cadastre-se.html">
+                <img src="../../menu/logo-refinance.png" alt="Logo Refinance">
+            </a>
+
+            <div class="mobile-menu">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+
+            <ul class="nav-list">
+                <li><a href="../../paginaCadastro/cadastre-se.html">Cadastro</a></li>
+                <li><a href="../../paginaperfil/perfil.html">Perfil</a></li>
+                <li><a href="../../paginaprimeirospassos/index.html">Primeiros Passos</a></li>
+                <li><a href="../../paginaservicos/servicos.html">Serviços</a></li>
+                <li><a href="../../paginasuporte/paginasuporte.html">Suporte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="relatorios-container">
+
+            <h1 class="titulo-relatorios">Relatórios Financeiros</h1>
+
+            <!-- ========================= -->
+            <!-- VISÃO GERAL -->
+            <!-- ========================= -->
+            <div class="bloco">
+                <h2>Visão Geral</h2>
+
+                <div class="dados-visao-geral">
+                    <p><strong>Total de Entradas:</strong> R$ <span id="totalEntradas">0.00</span></p>
+                    <p><strong>Total de Saídas:</strong> R$ <span id="totalSaidas">0.00</span></p>
+                    <p><strong>Saldo Atual:</strong> R$ <span id="saldoAtual">0.00</span></p>
+                    <p><strong>Quantidade de Lançamentos:</strong> <span id="qtdLancamentos">0</span></p>
+                </div>
+
+                <!-- Gráfico de Pizza -->
+                <canvas id="graficoVisaoGeral"></canvas>
+            </div>
+
+            <!-- ========================= -->
+            <!-- CATEGORIAS DE GASTOS -->
+            <!-- ========================= -->
+            <div class="bloco">
+                <h2>Categorias de Gastos</h2>
+
+                <div id="listaCategorias"></div>
+
+                <!-- Gráfico de Pizza -->
+                <canvas id="graficoCategorias"></canvas>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Copyright © 2026 Refinance | Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../../menu/mobile-navbar.js"></script>
+    <script src="script-relatorios.js"></script>
+
+</body>
+
+</html>

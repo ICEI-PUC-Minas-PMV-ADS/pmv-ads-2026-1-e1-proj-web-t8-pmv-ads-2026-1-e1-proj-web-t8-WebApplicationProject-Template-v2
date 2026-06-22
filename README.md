@@ -1,25 +1,22 @@
-# Título do Projeto
+Refinance
 
-`CURSO`
+ADS - Administração e Desenvolvimento de Sistemas
 
-`DISCIPLINA`
+PROJETO: Desenvolvimento de Aplicação Web Front-End
 
-`SEMESTRE`
+Primeiro Semestre de 2026
 
-[Descrever resumidamente, em um ou dois parágrafos, o projeto desenvolvido.]
+O objetivo geral deste projeto é a criação de uma aplicação web de fácil acesso, compreensão e uso que permita a pessoas com dificuldades financeiras a busca de instruções claras e práticas para tomadas de decisão acerca de sua vida financeira.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+* Geraldo Rodrigo Couto
+* Lucas Vinicius Moreira da Silva
+* Victória Silva Martins
 
 ## Orientador
 
-* Nome completo do professor
+* Clóvis Lemos Tavares
 
 # Documentação
 
@@ -35,11 +32,28 @@
 
 # Hospedagem
 
-* Insira o endereço eletrônico público de acesso ao conteúdo publicado. 
+* file:///C:/Users/Usuario/OneDrive/Documentos/GitHub/pmv-ads-2026-1-e1-proj-web-t8-pmv-ads-2026-1-e1-projempnegativados/codigo-fonte/paginaCadastro/cadastre-se.html   
 
 # Código-Fonte
 
 * <a href="codigo-fonte/README.md">Código Fonte</a>
+
+
+## Estratégia de Organização de Codificação 
+
+- Pasta src (root do projeto): index.html, index.css, index.js - Desenvolvedora responsável: Geraldo
+- Pasta src\serviços: serviços.html, serviços.css, serviços.js - Desenvolvedor responsável: Victoria.
+- Pasta src\suporte: suporte.html, suporte.css, suporte.js  - Desenvolvedora responsável: Lucas.
+
+## Instalação do Site
+
+O site em HTML/CSS/JS é um projeto estático, logo pode ser utilizado tanto em servidores como em navegadores web. Clique para acessar copie e cole no Browser:  file:///C:/Users/Usuario/OneDrive/Documentos/GitHub/pmv-ads-2026-1-e1-proj-web-t8-pmv-ads-2026-1-e1-projempnegativados/codigo-fonte/paginaCadastro/cadastre-se.html
+
+## Histórico de versões
+
+### [0.1.0] - 21/06/2026
+file:///C:/Users/Usuario/OneDrive/Documentos/GitHub/pmv-ads-2026-1-e1-proj-web-t8-pmv-ads-2026-1-e1-projempnegativados/codigo-fonte/paginaCadastro/cadastre-se.html
+
 
 # Apresentação
 
